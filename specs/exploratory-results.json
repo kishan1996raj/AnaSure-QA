@@ -1,0 +1,104 @@
+{
+  "steps": [
+    {
+      "name": "Open Login Page",
+      "url": "https://krtapp.knowledgerealtytrust.com/auth/login",
+      "title": "KRT - Login",
+      "screenshot": "specs/exploratory-login-page.png"
+    },
+    {
+      "name": "Inspect Login Page Elements",
+      "details": {
+        "inputs": [
+          {
+            "type": "text",
+            "name": "email",
+            "id": "email",
+            "placeholder": "Mobile Number/Email",
+            "outerHTML": "<input type=\"text\" name=\"email\" value=\"\" id=\"email\" tabindex=\"1\" placeholder=\"Mobile Number/Email\" size=\"35\" max-length=\"100\" style=\"\">"
+          },
+          {
+            "type": "password",
+            "name": "password",
+            "id": "password",
+            "placeholder": "Password",
+            "outerHTML": "<input type=\"password\" name=\"password\" value=\"\" id=\"password\" tabindex=\"2\" placeholder=\"Password\" size=\"35\" max-length=\"100\" style=\"\">"
+          }
+        ],
+        "buttons": [
+          {
+            "tag": "BUTTON",
+            "text": "Login",
+            "type": "submit",
+            "outerHTML": "<button type=\"submit\" class=\"submit-btn\" value=\"\">Login</button>"
+          }
+        ],
+        "links": [
+          {
+            "text": "",
+            "href": "https://krtapp.knowledgerealtytrust.com/auth/login"
+          },
+          {
+            "text": "Forgot password?",
+            "href": "https://krtapp.knowledgerealtytrust.com/auth/forgot_password"
+          },
+          {
+            "text": "Terms of Service",
+            "href": "https://krtapp.knowledgerealtytrust.com/terms-of-service"
+          },
+          {
+            "text": "Privacy Policy",
+            "href": "https://krtapp.knowledgerealtytrust.com/privacy-policy"
+          }
+        ],
+        "pageText": "WELCOME TO KRT\nEmail/Mobile number \nPassword \nForgot password?\nLogin\n\n\n\nTerms of Service I Privacy Policy"
+      }
+    },
+    {
+      "name": "Blank Submit",
+      "errorText": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-5ZGJDQZ\"\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe>\n\n\n\n\n    function formfocus() {\n        document.getElementById('email').focus();\n    }\n    window.onload = formfocus;\n\n\n\n    .section-main {\n        background-image: url(https://static-content.apnacomplex.com/images/nucleus/bg-image.jpg);\n    }\n\n\n\n\n    \n        \n            \n                \n                    \n                        \n                            \n                                \n                            \n                        \n                        \n                            Welcome to KRT\n                        \n                    \n                    You seem to have missed or incorrectly entered some data. Please correct the following and re-submit: The Email/Username field is required.\nThe Password field is required.\n                                        \n                                                Email/Mob",
+      "screenshot": "specs/exploratory-blank-submit.png"
+    },
+    {
+      "name": "Missing Email Submit",
+      "errorText": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-5ZGJDQZ\"\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe>\n\n\n\n\n    function formfocus() {\n        document.getElementById('email').focus();\n    }\n    window.onload = formfocus;\n\n\n\n    .section-main {\n        background-image: url(https://static-content.apnacomplex.com/images/nucleus/bg-image.jpg);\n    }\n\n\n\n\n    \n        \n            \n                \n                    \n                        \n                            \n                                \n                            \n                        \n                        \n                            Welcome to KRT\n                        \n                    \n                    You seem to have missed or incorrectly entered some data. Please correct the following and re-submit: The Email/Username field is required.\n                                        \n                                                Email/Mobile number\n                     ",
+      "screenshot": "specs/exploratory-missing-email.png"
+    },
+    {
+      "name": "Missing Password Submit",
+      "errorText": "403 Forbidden",
+      "screenshot": "specs/exploratory-missing-password.png"
+    },
+    {
+      "name": "Invalid Credentials",
+      "errorText": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-5ZGJDQZ\"\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe>\n\n\n\n\n    function formfocus() {\n        document.getElementById('email').focus();\n    }\n    window.onload = formfocus;\n\n\n\n    .section-main {\n        background-image: url(https://static-content.apnacomplex.com/images/nucleus/bg-image.jpg);\n    }\n\n\n\n\n    \n        \n            \n                \n                    \n                        \n                            \n                                \n                            \n                        \n                        \n                            Welcome to KRT\n                        \n                    \n                    You don't have an account linked with KRT. Please contact admin of your building                                        \n                                                Email/Mobile number\n                                            \n                    \n               ",
+      "screenshot": "specs/exploratory-invalid-credentials.png"
+    },
+    {
+      "name": "Direct Dashboard Access",
+      "url": "https://krtapp.knowledgerealtytrust.com/auth/login",
+      "screenshot": "specs/exploratory-dashboard-redirect.png"
+    },
+    {
+      "name": "Forgot Password Navigation",
+      "url": "https://krtapp.knowledgerealtytrust.com/auth/forgot_password",
+      "screenshot": "specs/exploratory-forgot-password.png"
+    },
+    {
+      "name": "Terms of Service Navigation",
+      "url": "https://krtapp.knowledgerealtytrust.com/terms-of-service",
+      "screenshot": "specs/exploratory-terms-service.png"
+    },
+    {
+      "name": "Privacy Policy Navigation",
+      "url": "https://krtapp.knowledgerealtytrust.com/privacy-policy",
+      "screenshot": "specs/exploratory-privacy-policy.png"
+    },
+    {
+      "name": "Password Visibility Toggle",
+      "inputTypeBefore": "password",
+      "toggleSuccess": true,
+      "screenshot": "specs/exploratory-password-toggle.png"
+    }
+  ]
+}
